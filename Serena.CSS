@@ -1,0 +1,67 @@
+ <style class="center-logo">
+       .center-logo{
+        display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 200px;
+    
+       } 
+       .Foundation{
+        color: rgb(144, 47, 255);
+        font-size: medium;
+        font-family: Arial, Helvetica;
+       }
+       ol{
+        color: rgb(38, 0, 255);
+        ul{
+            color: hsl(14, 81%, 4%);
+        }
+       }
+       .square-list{
+        list-style-type: square;
+       }
+       h1{
+    color: blue;
+    background-color: orange;
+    text-align: center;
+}
+table{
+    border: 2px solid orange;
+    margin: 2px solid orange;
+    
+}
+.th{
+    color: blue;
+}
+.td{
+    color: blueviolet;
+}
+caption,footer{
+    color: blue;
+    text-align: left;
+}
+footer{
+    text-align: center;
+    background-color: orange;
+}
+</style>
+/* h1::before{
+    content: "*" ;
+    
+}
+   */
+   /* header{
+    background:#ff6b35;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+} */
+ /* head{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+} */
